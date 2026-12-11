@@ -76,3 +76,15 @@ Una vez que `PC-VENTAS` forma parte del dominio (por ejemplo, con la IP `192.168
 4. Acepta el certificado de seguridad si aparece la advertencia y tendrás control gráfico completo sobre la sesión remota.
 
 ![Sesión activa de Escritorio Remoto](./images/drs.png)
+
+### Evidencia de conexión entre equipos (`PC-ADMIN` → `PC-VENTAS`)
+
+Como prueba adicional dentro del dominio `YORDAN.DEV.COM`, verificamos la conexión remota de punto a punto desde el equipo del área administrativa (`PC-ADMIN`) hacia el equipo del área de ventas (`PC-VENTAS`):
+
+1. Iniciamos la solicitud de conexión hacia el equipo destino mediante su nombre o dirección IP:
+
+![Conectando al dispositivo PC-VENTAS](./images/drsp2p.png)
+
+2. Tras validar las credenciales autorizadas del dominio, se establece la sesión remota con éxito:
+
+![Conexión exitosa desde PC-ADMIN hacia PC-VENTAS](./images/drsadmin-ventas.png)
