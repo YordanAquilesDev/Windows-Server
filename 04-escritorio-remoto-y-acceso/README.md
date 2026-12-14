@@ -88,3 +88,4 @@ Como prueba adicional dentro del dominio `YORDAN.DEV.COM`, verificamos la conexi
 2. Tras validar las credenciales autorizadas del dominio, se establece la sesión remota con éxito:
 
 ![Conexión exitosa desde PC-ADMIN hacia PC-VENTAS](./images/drsadmin-ventas.png)
+
